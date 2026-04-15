@@ -1,0 +1,32 @@
+{
+  "name": "vitepress-plugin-page-meta",
+  "version": "0.1.0",
+  "description": "VitePress plugin providing PageDates and ShareButtons components for document page metadata UI",
+  "keywords": [
+    "vitepress",
+    "vitepress-plugin",
+    "vue",
+    "dates",
+    "share"
+  ],
+  "author": "Rino, eMotionGraphics Inc.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rinodrops/vitepress-plugin-page-meta.git"
+  },
+  "homepage": "https://github.com/rinodrops/vitepress-plugin-page-meta",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "assets",
+    "PageDates.vue",
+    "ShareButtons.vue",
+    "index.js",
+    "index.d.ts"
+  ],
+  "peerDependencies": {
+    "vitepress": ">=1.0.0",
+    "vue": ">=3.0.0"
+  }
+}
